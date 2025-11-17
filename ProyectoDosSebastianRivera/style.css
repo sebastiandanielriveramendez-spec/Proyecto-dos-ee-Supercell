@@ -1,0 +1,201 @@
+header{
+    border-style: solid;
+    border-width: 10px;
+    background-color: rgb(3, 3, 3);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 400px;
+    margin: 5px;
+    padding: 0 20px;
+}
+
+.Index{
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+}
+
+.Index li{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+    position: relative;
+    padding: 5px;
+}
+
+h1,h2 {
+    text-align: center;
+    letter-spacing: 1px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Mirar_Video{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url("https://supercell.com/_next/static/media/frontpage_hero.8bc64969.webp");
+    background-position: center;
+    background-size: cover;
+    width: auto;
+    height: 50rem;
+    align-items: center;
+} 
+
+.Video{
+    width: 100px;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: rgb(3, 87, 167);
+    background-color: rgb(3, 87, 167);
+}
+
+.Video > a{
+    color: white;
+}
+
+img{
+    width: 60%;
+    height: 60%;
+    list-style-type: none;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: lighter;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.Primer-info{
+    display: flex;
+    text-align: center;
+}
+
+.Segundo-info{
+    display: flex;
+    text-align: center;
+}
+
+.Tercera-info{
+    display: flex;
+    text-align: center;
+}
+
+.Cuarta-info{
+    display: flex;
+    text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-image: url("https://supercell.com/_next/static/media/bg_wmg_brawlstars.502a8c41.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+
+.text {
+  flex: 1 1 40%;
+  max-width: 500px;
+  text-align: center;
+  color: #ffffff;
+  margin: 50px;
+}
+
+.text h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.text p {
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.btn {
+  width: 100px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #ffffff;
+  background-color: #ffffff;
+  color: black;
+  
+}
+
+.image img {
+  max-width: 100000px;
+  height: 20rem;
+  float: right;
+}
+
+.text2{
+   flex: 1 1 40%;
+  max-width: 500px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.text2 h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.text2 p {
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.btn2 {
+  width: 100px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #ffffff;
+  background-color: #ffffff;
+  color: black;
+}
+
+.image2 img {
+  max-width: 100000px;
+  height: 20rem;
+  float: left;
+}
+
+footer {
+  border-style: solid;
+  border-width: 10px;
+  background-color: rgb(3, 3, 3);
+}
+
+.f-or-unf {
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 400px;
+    margin: 5px;
+    padding: 0 20px;
+    color: #ffffff;
+}
+
+.Settings li {
+  display: inline-block;
+  color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+    position: relative;
+    padding: 5px;
+}
